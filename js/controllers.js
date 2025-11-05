@@ -9,7 +9,7 @@ app.controller("ProjectsCtrl", function($scope) {
     { 
       title: "Portfolio Website", 
       desc: "A personal portfolio built using AngularJS, HTML, and CSS.", 
-      link: "https://github.com/nikghige/portfolio" 
+      link: "https://github.com/nikghige/Nikhil-s-Portfolio.git" 
     },
     { 
       title: "Clinic Management System", 
