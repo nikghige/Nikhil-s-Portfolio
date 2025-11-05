@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en" ng-app="portfolioApp">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nikhil Ghige | Portfolio</title>
+
+  <!-- AngularJS -->
+  <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.3/angular.min.js"></script>
+  <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.3/angular-route.min.js"></script>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+
+  <!-- App JS (must load after angular & ngRoute) -->
+  <script src="js/app.js"></script>
+  <script src="js/controllers.js"></script>
+</head>
+<body>
+
+  <!-- Animated Background (keeps content above) -->
+  <div class="background"></div>
+
+  <header>
+    <div class="header-inner">
+      <h1>Nikhil Ghige's Portfolio</h1>
+      <nav>
+        <a href="#!/">Home</a>
+        <a href="#!/projects">Projects</a>
+        <a href="#!/certificates">Certificates</a>
+        <a href="#!/contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="view-wrap">
+      <main ng-view></main>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Nikhil Ghige | Built with ❤️</p>
+  </footer>
+
+</body>
+</html>
+
+
+  

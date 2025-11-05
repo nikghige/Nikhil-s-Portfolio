@@ -1,0 +1,8 @@
+<section>
+  <h2>Projects</h2>
+  <div ng-repeat="p in projects" class="project">
+    <h3>{{p.title}}</h3>
+    <p>{{p.desc}}</p>
+    <a ng-if="p.link" ng-href="{{p.link}}" target="_blank" rel="noopener">View Project</a>
+  </div>
+</section>
